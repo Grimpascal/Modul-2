@@ -1,0 +1,6 @@
+@TugasPAA_HostAddress = http://localhost:5171
+
+GET {{TugasPAA_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
